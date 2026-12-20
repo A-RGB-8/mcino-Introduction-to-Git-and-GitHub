@@ -1,0 +1,7 @@
+$ git branch -a -vv
+  bug-fix-revert                cdc0873 [origin/bug-fix-revert] Add bug-fix-revert curl verification
+* main                          cdc0873 [origin/main] Add bug-fix-revert curl verification
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert cdc0873 Add bug-fix-revert curl verification
+  remotes/origin/main           cdc0873 Add bug-fix-revert curl verification
+  remotes/upstream/main         ad95b0a Create close_pr.yml
