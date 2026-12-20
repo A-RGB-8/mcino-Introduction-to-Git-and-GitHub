@@ -1,0 +1,17 @@
+$ curl -s https://api.github.com/repos/A-RGB-8/mcino-Introduction-to-Git-and-GitHub/pulls/1 | grep -E '"html_url": "https://github.com/[^"]*/pull/1"|"state"|"title"|"label"|"full_name"|"fork"' | head -20
+  "html_url": "https://github.com/A-RGB-8/mcino-Introduction-to-Git-and-GitHub/pull/1",
+  "state": "open",
+  "title": "Fix typo in simple-interest.sh and revert it",
+    "label": "A-RGB-8:bug-fix-revert",
+      "full_name": "A-RGB-8/mcino-Introduction-to-Git-and-GitHub",
+      "fork": true,
+    "label": "A-RGB-8:main",
+      "full_name": "A-RGB-8/mcino-Introduction-to-Git-and-GitHub",
+      "fork": true,
+
+$ curl -s https://api.github.com/repos/A-RGB-8/mcino-Introduction-to-Git-and-GitHub | grep -E '^  "(full_name|fork)"|^  "parent"|^    "full_name"' | head -5
+  "full_name": "A-RGB-8/mcino-Introduction-to-Git-and-GitHub",
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
